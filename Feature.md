@@ -1,0 +1,1 @@
+* It creates a database by the table structure's modeling by object class.
