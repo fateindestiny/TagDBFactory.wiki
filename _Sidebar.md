@@ -1,6 +1,5 @@
 [Home](Home)
 ----
-* **[Feature](Feature)**
 * **[Introduce](Introduce)**
 * **[Function](Function)**
 * **[Usage](Usage)**
