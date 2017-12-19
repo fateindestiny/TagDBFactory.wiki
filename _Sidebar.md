@@ -1,5 +1,10 @@
 [Home](Home)
 ----
 * **[Feature](Feature)**
+* **[Introduce](Introduce)**
+* **[Function](Function)**
+* **[Usage](Usage)**
 ----
-* **[특징 및 기능](특징_및_기능)**
+* **[소개](소개)**
+* **[기능](기능)**
+* **[사용법](사용법)**
